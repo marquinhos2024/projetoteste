@@ -1,0 +1,6 @@
+# Ignore environment variable files
+.env
+.env.*
+
+# Ignore SQL dump files
+*.sql
